@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started app for Discord
 
 This project contains a basic rock-paper-scissors-style Discord app written in JavaScript, built for the [getting started guide](https://discord.com/developers/docs/getting-started).
@@ -106,3 +107,7 @@ Click **Save Changes**, and your app should be ready to run 🚀
 - Browse the `examples/` folder in this project for smaller, feature-specific code examples
 - Join the **[Discord Developers server](https://discord.gg/discord-developers)** to ask questions about the API, attend events hosted by the Discord API team, and interact with other devs.
 - Check out **[community resources](https://discord.com/developers/docs/topics/community-resources#community-resources)** for language-specific tools maintained by community members.
+=======
+# CorporateShill
+A discord bot for improving company morale
+>>>>>>> 0efd316403621e9367257a1e5969d39a683a6a23
